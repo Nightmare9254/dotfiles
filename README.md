@@ -1,7 +1,5 @@
 # Dot files
 
-## Inspired by [JaKooLit](https://github.com/JaKooLit/Hyprland-Dots)
-
 ## Installation
 
 - Install [GNU Stow](https://www.gnu.org/software/stow/)

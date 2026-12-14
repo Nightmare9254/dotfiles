@@ -1,0 +1,3 @@
+interface:
+  display_name: "Show Changes"
+  short_description: "Screenshot a branch's UI changes on mobile and desktop"
